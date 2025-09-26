@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>X Mockup</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">𝕏</div>
+            <nav>
+                <ul>
+                    <li class="active"><i class="fa-solid fa-house"></i> <span>Home</span></li>
+                    <li><i class="fa-solid fa-hashtag"></i> <span>Explore</span></li>
+                    <li><i class="fa-regular fa-bell"></i> <span>Notifications</span></li>
+                    <li><i class="fa-regular fa-envelope"></i> <span>Messages</span></li>
+                    <li><i class="fa-regular fa-bookmark"></i> <span>Bookmarks</span></li>
+                    <li><i class="fa-solid fa-users"></i> <span>Communities</span></li>
+                    <li><i class="fa-solid fa-star"></i> <span>Premium</span></li>
+                    <li><i class="fa-regular fa-user"></i> <span>Profile</span></li>
+                    <li><i class="fa-solid fa-ellipsis"></i> <span>More</span></li>
+                </ul>
+            </nav>
+            <button class="post-btn-1">Post</button>
+            <div class="profile">
+                <div class="avatar">
+                    <img src="default_profile_normal.png" alt="profile pic">
+                </div>
+                <div>
+                    <div class="profile-name">Peccatulum</div>
+                    <div class="profile-handle">@Peccatulum16959</div>
+                </div>
+            </div>
+        </aside>
+        <!-- Main Feed -->
+        <main class="feed">
+            <div class="feed-header">
+                <span class="active">For you</span>
+                <span class="header-divider"></span>
+                <span>Following</span>
+            </div>
+            <div class="whats-happening">
+                <div class="whats-happening-top">
+                    <div class="avatar">
+                        <img src="default_profile_normal.png" alt="profile pic">
+                    </div>
+                    <input type="text" placeholder="What's happening?" disabled>
+                </div>
+                <div class="whats-happening-bottom">
+                    <div class="icons">
+                        <span><i class="fa-regular fa-image"></i></span>
+                        <span><i class="fa-solid fa-film"></i></span>
+                        <span><i class="fa-regular fa-face-smile"></i></span>
+                        <span><i class="fa-regular fa-calendar"></i></span>
+                        <span><i class="fa-solid fa-location-dot"></i></span>
+                    </div>
+                    <button class="post-btn-2"><strong>Post</strong></button>
+                </div>
+            </div>
+            <!-- Post Example -->
+            <div class="post">
+                <div class="post-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <span class="author">IGN Brasil <span class="verified"><i class="fa-solid fa-circle-check"></i></span></span>
+                        <span class="handle">@IGNBrasil · 42m</span>
+                    </div>
+                </div>
+                <div class="post-text">
+                    O filme de Resident Evil dirigido pelo Zach Cregger vai introduzir personagens novos para a franquia.
+                </div>
+                <!-- For embedded tweet/video -->
+                <div class="post-media">
+                    <blockquote class="twitter-tweet" data-media-max-width="560"><p lang="pt" dir="ltr">O filme de Resident Evil dirigido pelo Zach Cregger vai introduzir personagens novos para a franquia. <a href="https://t.co/Pn00PcNHTf">pic.twitter.com/Pn00PcNHTf</a></p>&mdash; IGN Brasil (@IGNBrasil) <a href="https://twitter.com/IGNBrasil/status/1971635884912181330?ref_src=twsrc%5Etfw">September 26, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+                </div>
+                <div class="post-actions">
+                    <div class="left-group">
+                        <span><i class="fa-solid fa-retweet"></i></span>
+                        <span><i class="fa-solid fa-upload"></i></span>
+                    </div>
+                    <div class="right-group">
+                        <span><i class="fa-regular fa-comment"></i></span>
+                        <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                </div>
+                <div class="post-stats">
+                    <span><i class="fa-regular fa-comment"></i> 5</span>
+                    <span><i class="fa-regular fa-heart"></i> 566</span>
+                </div>
+            </div>
+            <!-- Another Post Example -->
+            <div class="post">
+                <div class="post-header">
+                    <div class="avatar"></div>
+                    <div>
+                        <span class="author">IGN Brasil <span class="verified"><i class="fa-solid fa-circle-check"></i></span></span>
+                        <span class="handle">@IGNBrasil · 4h</span>
+                    </div>
+                </div>
+                <div class="post-text">
+                    EA Sports FC 26 apresenta solidez e evolução em relação aos últimos anos e traz algumas inovações valiosas no online, enquanto o PvE permanece deixado ao relento.
+                    <br>
+                    Leia a review completa: <span class="link">tinyurl.com/myrp7s6d</span>
+                </div>
+                <!-- For image post -->
+                <div class="post-media">
+                    <img src="EA Sports.jpg" alt="EA Sports" />
+                </div>
+                <div class="post-actions">
+                    <div class="left-group">
+                        <span><i class="fa-solid fa-retweet"></i></span>
+                        <span><i class="fa-solid fa-upload"></i></span>
+                    </div>
+                    <div class="right-group">
+                        <span><i class="fa-regular fa-comment"></i></span>
+                        <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                </div>
+                <div class="post-stats">
+                    <span><i class="fa-regular fa-comment"></i> 12</span>
+                    <span><i class="fa-regular fa-heart"></i> 210</span>
+                </div>
+            </div>
+        </main>
+        <!-- Right Bar -->
+        <aside class="rightbar">
+            <div class="search-bar">
+                <input type="text" placeholder="Search" />
+                <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div>
+            <div class="subscribe">
+                <strong>Subscribe to Premium</strong>
+                <p>Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+                <button class="subscribe-btn">  Subscribe</button>
+            </div>
+            <div class="news">
+                <strong>Today's News <span class="close"><i class="fa-solid fa-xmark"></i></span></strong>
+                <ul>
+                    <li>
+                        <span class="news-title">Dozens of Diplomats from Over 50 Countries Walk Out During Netanyahu's U...</span>
+                        <span class="news-meta">9 hours ago · News · 354.7K posts</span>
+                    </li>
+                    <li>
+                        <span class="news-title">NFL Announces Three Regular-Season Games in Rio de Janeiro Starting 2026</span>
+                        <span class="news-meta">2 hours ago · Sports · 2,190 posts</span>
+                    </li>
+                    <li>
+                        <span class="news-title">Freen Sarocha Chankimha Attends Valentino Fall/Winter 2025 Presentation i...</span>
+                        <span class="news-meta">11 hours ago · Entertainment · 104.6K posts</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="trending">
+                <strong>What's happening</strong>
+                <ul>
+                    <li>
+                        <span class="trend-title">#TribulationIsSoon</span>
+                        <span class="trend-meta">Trending in Brazil · 3,653 posts</span>
+                    </li>
+                    <li>
+                        <span class="trend-title">PAULINHO É O GOLPE</span>
+                        <span class="trend-meta">Trending in Brazil · 40K posts</span>
+                    </li>
+                    <li>
+                        <span class="trend-title">#20anosdeCrepusculo</span>
+                        <span class="trend-meta">Trending in Brazil · 20K posts</span>
+                    </li>
+                    <li>
+                        <span class="trend-title">O São Paulo</span>
+                        <span class="trend-meta">Sports · 46.1K posts</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
